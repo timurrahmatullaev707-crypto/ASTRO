@@ -1,0 +1,12 @@
+Additional celestial-body textures (downscaled to 2048x1024 for real-time use):
+
+- phobos.jpg — Askaniy Anpilogov / Phil Stooke Small Bodies Maps, NASA PDS (CC BY 3.0), see LICENSE-phobos.jpg.txt. Source: CelestiaContent textures/hires/phobos.jpg.
+- deimos.jpg — Phil Stooke Small Bodies Maps, NASA PDS (CC0 1.0), see LICENSE-deimos.jpg.txt. Source: CelestiaContent textures/hires/deimos.jpg.
+- ganymede.jpg — Askaniy Anpilogov, NASA/JPL-Caltech/ASI/USGS, Bjorn Jonsson, Brian Swift (CC BY 3.0), see LICENSE-ganymede.jpg.txt. Source: CelestiaContent textures/hires/ganymede.jpg.
+- titan.jpg — Askaniy Anpilogov, Pedro Garcia, AstroChara, Martonchik & Orton, Karkoschka et al., Seignovert et al., NASA/JPL-Caltech/ASI/USGS (CC BY 3.0), see LICENSE-titan.jpg.txt. Source: CelestiaContent textures/hires/titan.png (RGB channels only).
+- enceladus.jpg — Cassini colour map by Paul Schenk, via CelestiaContent textures/hires/enceladus.jpg (NASA-derived; no per-file SPDX sidecar upstream).
+- ceres.jpg — NASA Dawn colour-filter composite, via CelestiaContent textures/hires/ceres.jpg (NASA-derived; no per-file SPDX sidecar upstream).
+- europa.jpg, callisto.jpg — MIT-licensed artastra@1.0.8 texture package (https://github.com/SDEscobedo/artastra).
+- ss_pluto.jpg — Solar System Scope / INOVE, CC BY 4.0, via GemB1123/gemb-planet-textures (1024x512 original; upscaled file name retained).
+
+All files are equirectangular albedo maps used on spheres in ASTROX. NASA/JPL/ESA names are credits only and do not imply endorsement.
